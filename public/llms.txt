@@ -9,7 +9,7 @@
 - Company: niti ai (https://niti.ai)
 - Location: Bengaluru, India
 - Email: hi@dupenodi.dev
-- Calendly (15 min): https://calendly.com/sarath-dpudi/15min
+- Calendly (15 min): https://dupenodi.dev/book
 - Website: https://dupenodi.dev
 
 ## Expertise
@@ -33,7 +33,7 @@ Essays are published as MDX at https://dupenodi.dev/writing
 - LinkedIn: https://www.linkedin.com/comm/in/sarath-donepudi/
 - X: https://x.com/dupenodi
 - Resume: https://dupenodi.dev/resume.pdf
-- Calendly: https://calendly.com/sarath-dpudi/15min
+- Calendly: https://dupenodi.dev/book
 
 ## Site sections
 

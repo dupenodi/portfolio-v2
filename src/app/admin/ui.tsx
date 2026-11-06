@@ -11,6 +11,7 @@ const NAV = [
   { href: "/admin/projects", label: "projects" },
   { href: "/admin/writing", label: "writing" },
   { href: "/admin/photos", label: "photos" },
+  { href: "/admin/bookings", label: "bookings" },
 ];
 
 export function AdminNav() {

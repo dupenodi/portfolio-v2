@@ -47,7 +47,7 @@ ${jobs
   .join("\n")}
 ${study.map((e) => `- Education: ${e.title}, ${e.org}${e.location ? `, ${e.location}` : ""} (${e.period}).`).join("\n")}
 - Skills: ${skillGroups.map((g) => `${g.label}: ${g.items}`).join("; ")}.
-- Links: github ${site.github}, linkedin ${site.linkedin}, x ${site.twitterUrl}, resume ${site.url}${site.resumeUrl}, book a call ${site.calendly}.
+- Links: github ${site.github}, linkedin ${site.linkedin}, x ${site.twitterUrl}, resume ${site.url}${site.resumeUrl}, book a call ${site.url}/book.
 
 Side projects:
 ${projects || "- (couldn't load the list right now)"}`;

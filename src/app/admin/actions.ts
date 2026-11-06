@@ -325,3 +325,12 @@ export async function deletePhoto(id: string) {
   if (data && !/^https?:/.test(data.path)) fail("remove photo file", (await client.storage.from(PHOTOS_BUCKET).remove([data.path])).error);
   published();
 }
+
+// ── booking traces ──
+
+export async function deleteBookingTrace(id: string) {
+  const client = await db();
+  fail("delete trace", (await client.from("booking_traces").delete().eq("id", id)).error);
+  revalidatePath("/admin/bookings");
+  redirect("/admin/bookings");
+}

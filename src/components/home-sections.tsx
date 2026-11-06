@@ -132,10 +132,10 @@ export function HomeSections({
           <div>
             <p className="label">talk</p>
             <p>
-              15 minutes, on {" "}
-              <a href={site.calendly} {...external} data-cuelume-hover="tick">calendly</a>
-              {" or "}
-              <a href="https://cal.com/sarath-dpudi/15min" {...external} data-cuelume-hover="tick">cal.com</a>
+              15 minutes, on{" "}
+              <Link href="/book" data-cuelume-hover="tick">
+                calendly
+              </Link>
             </p>
           </div>
           <div>

@@ -3022,3 +3022,148 @@ button[data-busy] {
     animation: none;
   }
 }
+
+/* ── booking intake & confirmation (/book, /book/confirmed) ── */
+
+.book-head {
+  margin: 12vh 0 48px;
+}
+
+.book-form {
+  display: grid;
+  gap: 20px;
+  animation: settle 900ms 120ms cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 640px) {
+  .book-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.book-field {
+  display: grid;
+  gap: 6px;
+}
+
+.book-label {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+
+.book-optional {
+  color: var(--ink-faint);
+  font-size: 0.75rem;
+}
+
+.book-field input,
+.book-field select,
+.book-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid var(--ink-hair);
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--ink) 2.5%, transparent);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.95rem;
+  transition: border-color 180ms ease, background-color 180ms ease;
+}
+
+.book-field input::placeholder,
+.book-field textarea::placeholder {
+  color: var(--ink-faint);
+}
+
+.book-field input:focus,
+.book-field select:focus,
+.book-field textarea:focus {
+  border-color: var(--ink-line);
+  background: color-mix(in srgb, var(--ink) 4%, transparent);
+  outline: none;
+}
+
+.book-field textarea {
+  resize: vertical;
+}
+
+.book-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 8px;
+  padding-top: 20px;
+  border-top: 1px solid var(--ink-hair);
+}
+
+.book-provider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.book-pills {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.book-pill {
+  padding: 5px 12px;
+  border: 1px solid var(--ink-hair);
+  border-radius: 999px;
+  background: none;
+  color: var(--ink-soft);
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: border-color 160ms ease, color 160ms ease, background-color 160ms ease;
+}
+
+.book-pill[data-on],
+.book-pill:hover {
+  border-color: var(--ink-line);
+  color: var(--ink);
+}
+
+.book-pill[data-on] {
+  background: color-mix(in srgb, var(--ink) 6%, transparent);
+}
+
+.book-submit {
+  padding: 10px 18px;
+  border: 1px solid var(--ink);
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--studio);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: opacity 160ms ease;
+}
+
+.book-submit:hover:not(:disabled) {
+  opacity: 0.86;
+}
+
+.book-submit:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.book-done {
+  padding: 24px 0;
+  border-top: 1px solid var(--ink-hair);
+  animation: settle 600ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}

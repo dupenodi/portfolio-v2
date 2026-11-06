@@ -8,7 +8,7 @@ export default async function Overview() {
     if (filter) q = q.eq(filter[0], filter[1]);
     return (await q).count ?? 0;
   };
-  const [experience, projects, hiddenProjects, posts, drafts, trips, photos] = await Promise.all([
+  const [experience, projects, hiddenProjects, posts, drafts, trips, photos, bookings] = await Promise.all([
     count("experience"),
     count("projects", ["published", true]),
     count("projects", ["published", false]),
@@ -16,6 +16,7 @@ export default async function Overview() {
     count("posts", ["draft", true]),
     count("trips"),
     count("photos"),
+    count("booking_traces"),
   ]);
 
   const cards = [
@@ -23,6 +24,7 @@ export default async function Overview() {
     { href: "/admin/projects", label: "projects", value: projects, note: `shown · ${hiddenProjects} hidden` },
     { href: "/admin/writing", label: "writing", value: posts, note: `published · ${drafts} draft${drafts === 1 ? "" : "s"}` },
     { href: "/admin/photos", label: "photos", value: photos, note: `across ${trips} trip${trips === 1 ? "" : "s"}` },
+    { href: "/admin/bookings", label: "bookings", value: bookings, note: "calendar traces & ips" },
   ];
 
   return (
