@@ -2,7 +2,6 @@ export const site = {
   name: "Sharath Donepudi",
   url: "https://dupenodi.dev",
   email: "hi@dupenodi.dev",
-  calendly: "https://calendly.com/sarath-dpudi/15min",
   resumeUrl: "/resume.pdf",
   location: "bengaluru, india",
   image: "/joel.png",

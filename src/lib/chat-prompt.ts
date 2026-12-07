@@ -47,7 +47,7 @@ ${jobs
   .join("\n")}
 ${study.map((e) => `- Education: ${e.title}, ${e.org}${e.location ? `, ${e.location}` : ""} (${e.period}).`).join("\n")}
 - Skills: ${skillGroups.map((g) => `${g.label}: ${g.items}`).join("; ")}.
-- Links: github ${site.github}, linkedin ${site.linkedin}, x ${site.twitterUrl}, resume ${site.url}${site.resumeUrl}, book a call ${site.url}/book.
+- Links: github ${site.github}, linkedin ${site.linkedin}, x ${site.twitterUrl}, resume ${site.url}${site.resumeUrl}, email ${site.email}. There is no call booking; to talk, people email.
 
 Side projects:
 ${projects || "- (couldn't load the list right now)"}`;

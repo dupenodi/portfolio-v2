@@ -137,7 +137,6 @@ export function personJsonLd() {
       site.github,
       site.linkedin,
       site.twitterUrl,
-      site.calendly,
       `${site.url}/writing`,
     ],
   };

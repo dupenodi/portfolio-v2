@@ -130,15 +130,6 @@ export function HomeSections({
             <CopyEmail email={site.email} />
           </div>
           <div>
-            <p className="label">talk</p>
-            <p>
-              15 minutes, on{" "}
-              <Link href="/book" data-cuelume-hover="tick">
-                calendly
-              </Link>
-            </p>
-          </div>
-          <div>
             <p className="label">elsewhere</p>
             <p className="closing-links">
               <a href={site.github} {...external} data-cuelume-hover="tick">github</a>

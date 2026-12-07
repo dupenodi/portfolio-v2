@@ -22,6 +22,11 @@ const nextConfig: NextConfig = {
   experimental: {
     optimizePackageImports: ["lucide-react"],
   },
+  // Call booking (Calendly / Cal.com) was removed: it drew spam bookings. Old /book links land on the home page,
+  // where the email is the way to get in touch.
+  async redirects() {
+    return [{ source: "/book/:path*", destination: "/", permanent: false }];
+  },
   // The studio's models and textures: served from cache for a day, then from cache while revalidating for a week,
   // so a returning visitor's studio loads without a round trip per file.
   async headers() {
